@@ -16,4 +16,4 @@ rm -rf app config db bin lib log node_modules assets public script storage test 
 rails new . --css=tailwind
 ```
 > [!NOTE]
-> 上記コマンドを実行後、ターミナル上で`{フォルダのpath}/.gitignore? (enter "h" for help) [Ynaqdhm]`のような質問をされた場合は、ファイルを上書きしていいか聞かれているので、`Y`または`n`で答えて進めてください。
+> 上記コマンドを実行後、ターミナル上で`{フォルダのpath}/.gitignore? (enter "h" for help) [Ynaqdhm]`のような質問をされた場合は、ファイルを上書きしていいか聞かれているので、`Y`または`N`で答えて進めてください。
