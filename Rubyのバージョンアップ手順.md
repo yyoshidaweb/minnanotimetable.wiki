@@ -13,8 +13,7 @@ mise ls-remote ruby | grep -v - | tail -1
 ```
 
 3. 上記コマンドで出力されたバージョンのRubyをインストールするため、以下のコマンドを実行する。
-
-例：3.4.7の場合
+    * 例：3.4.7の場合
 ```
 mise install ruby@3.4.7
 ```
@@ -32,7 +31,7 @@ bundle install
 
 7. 以下のコマンドで`mise.toml`ファイルを作成する
 
-例 3.4.7の場合
+    * 例 3.4.7の場合
 ```
 mise use ruby@3.4.7
 ```
