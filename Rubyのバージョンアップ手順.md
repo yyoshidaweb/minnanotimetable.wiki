@@ -31,6 +31,7 @@ bundle install
 ```
 
 7. 以下のコマンドで`mise.toml`ファイルを作成する
+
 例 3.4.7の場合
 ```
 mise use ruby@3.4.7
