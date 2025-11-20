@@ -1,6 +1,7 @@
 ## 🎶 このプロジェクトについて
 * [要件定義書](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9%E6%9B%B8)
 
+* [コミットメッセージ規約](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A6%8F%E7%B4%84)
 
 
 ---
