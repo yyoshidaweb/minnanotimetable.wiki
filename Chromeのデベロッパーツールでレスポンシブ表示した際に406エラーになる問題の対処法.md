@@ -10,5 +10,3 @@ Railsはデフォルトで最新ブラウザしか許可しないが、デベロ
       allow_browser versions: :modern
   end
 ```
-
-これでdevelop環境でのみ全てのブラウザが許可され、production環境やstaging環境では最新ブラウザのみを許可するようになります。
