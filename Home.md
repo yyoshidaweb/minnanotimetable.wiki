@@ -3,7 +3,7 @@
 
 * [コミットメッセージ規約](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A6%8F%E7%B4%84)
 
-* [Chromeのデベロッパーツールでレスポンシブ表示した際に406エラーになる問題の対処法](https://github.com/yyoshidaweb/minnanotimetable/wiki/Chrome%E3%81%AE%E3%83%87%E3%83%99%E3%83%AD%E3%83%83%E3%83%91%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%E3%81%A7%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B7%E3%83%96%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AB406%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95)
+
 
 
 ---
@@ -14,3 +14,5 @@
 * [RailsアプリをGit管理を継続しながら再構築する手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/Rails%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92Git%E7%AE%A1%E7%90%86%E3%82%92%E7%B6%99%E7%B6%9A%E3%81%97%E3%81%AA%E3%81%8C%E3%82%89%E5%86%8D%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
 
 * [Rubyのバージョンアップ手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/Ruby%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E6%89%8B%E9%A0%86)
+
+* [Chromeのデベロッパーツールでレスポンシブ表示した際に406エラーになる問題の対処法](https://github.com/yyoshidaweb/minnanotimetable/wiki/Chrome%E3%81%AE%E3%83%87%E3%83%99%E3%83%AD%E3%83%83%E3%83%91%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%E3%81%A7%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B7%E3%83%96%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AB406%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95)
