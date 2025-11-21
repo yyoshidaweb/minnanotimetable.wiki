@@ -3,6 +3,8 @@
 
 * [環境構成一覧](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E6%88%90%E4%B8%80%E8%A6%A7)
 
+* [GitHubと自動デプロイの運用方針（GitHub Flow）](https://github.com/yyoshidaweb/minnanotimetable/wiki/GitHub%E3%81%A8%E8%87%AA%E5%8B%95%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%AE%E9%81%8B%E7%94%A8%E6%96%B9%E9%87%9D%EF%BC%88GitHub-Flow%EF%BC%89)
+
 * [コミットメッセージ規約](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A6%8F%E7%B4%84)
 
 
