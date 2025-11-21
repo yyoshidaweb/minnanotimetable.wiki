@@ -1,7 +1,7 @@
 ## 🎶 このプロジェクトについて
 * [要件定義書](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9%E6%9B%B8)
 
-* [システム構成方針](https://github.com/yyoshidaweb/minnanotimetable/wiki/システム構成方針)
+* [システム構成方針](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A7%8B%E6%88%90%E6%96%B9%E9%87%9D)
 
 * [GitHubと自動デプロイの運用方針（GitHub Flow）](https://github.com/yyoshidaweb/minnanotimetable/wiki/GitHub%E3%81%A8%E8%87%AA%E5%8B%95%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%AE%E9%81%8B%E7%94%A8%E6%96%B9%E9%87%9D%EF%BC%88GitHub-Flow%EF%BC%89)
 
