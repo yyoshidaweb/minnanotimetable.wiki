@@ -131,15 +131,31 @@ end
   }
 ```
 
-### 8. サインイン画面（ビュー）に Google ログインリンクを追加
-1. Deviseのビューファイルを一括作成
+### 8. サインイン画面（ビュー）を作成
+Deviseのビューファイルを一括作成
 ```
 rails generate devise:views
 ```
-2. Devise のサインインページ`app/views/devise/sessions/new.html.erb`に以下を追加
-```erb
-<%= link_to "Googleでログイン", user_google_oauth2_omniauth_authorize_path, class: "btn btn-google" %>
+
+### 9. `omniauth-rails_csrf_protection`を追加する
+1. `Gemfile`に以下を追加する
 ```
+# OAuth2のCSRF対策
+gem "omniauth-rails_csrf_protection"
+```
+
+2. 以下を実行
+```
+bundle install
+```
+
+### 10. Google認証の動作確認
+1. ローカル開発環境で http://localhost:3000/users/sign_in にアクセス
+2. `Sign in with GoogleOauth2`というリンクをクリックする
+3. Googleアカウント選択ページに遷移するので任意のアカウントでログインする
+4. トップページにリダイレクトされる
+5. `rails console`でコンソールを開く
+6. `User.last`で上記でログインしたユーザーの情報が保存されていることが確認できれば成功
 
 
 ## 参考サイト
