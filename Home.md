@@ -20,3 +20,5 @@
 * [Chromeのデベロッパーツールでレスポンシブ表示した際に406エラーになる問題の対処法](https://github.com/yyoshidaweb/minnanotimetable/wiki/Chrome%E3%81%AE%E3%83%87%E3%83%99%E3%83%AD%E3%83%83%E3%83%91%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%E3%81%A7%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B7%E3%83%96%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AB406%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95)
 
 * [Railsアプリのステージング環境をRender上に作る手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/Rails%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0%E7%92%B0%E5%A2%83%E3%82%92Render%E4%B8%8A%E3%81%AB%E4%BD%9C%E3%82%8B%E6%89%8B%E9%A0%86)
+
+* [erbファイルをVScodeの拡張機能で自動フォーマットする手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/erb%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92VScode%E3%81%AE%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD%E3%81%A7%E8%87%AA%E5%8B%95%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
