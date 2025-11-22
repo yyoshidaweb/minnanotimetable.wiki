@@ -60,7 +60,10 @@ end
 ### 3. Google OAuth クライアントの準備
 1. Google Cloud Console に行く
 2. OAuth 用クライアント ID を作成
-    * 承認済みリダイレクト URI に `http://localhost:3000/users/auth/google_oauth2/callback` を登録
+    * 承認済みリダイレクト URI に以下を登録
+```
+http://localhost:3000/users/auth/google_oauth2/callback
+```
 3. クライアント ID とクライアント シークレットを控える
 
 ### 4. OmniAuth 設定
