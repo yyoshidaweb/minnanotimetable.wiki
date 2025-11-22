@@ -1,0 +1,96 @@
+## 手順
+### 1. Devise を導入する
+1. `Gemfile`に以下を追加
+```
+gem 'devise'
+gem 'omniauth-google-oauth2'
+```
+
+2. 以下を実行
+```
+bundle install
+```
+
+3. Deviseをセットアップ
+```
+bin/rails generate devise:install
+```
+
+4. DeviseのUserモデルを作成
+```
+bin/rails generate devise User
+bin/rails db:migrate
+```
+
+
+### 2. User モデルに OAuth 用カラムを追加
+1. マイグレーションを作成
+```
+bin/rails generate migration AddOmniauthToUsers provider:string uid:string
+```
+
+2. マイグレーション実行
+```
+bin/rails db:migrate
+```
+
+3. `app/models/user.rb`にDevise設定とOAuth用メソッドを追加
+```ruby
+class User < ApplicationRecord
+  # Include default devise modules. Others available are:
+  # :confirmable, :lockable, :timeoutable, :trackable and :omniauthable
+  # Deviseで利用する機能を指定（DB認証、登録、パスワードリセット、セッション保持、メール検証、外部認証）
+  devise :database_authenticatable, :registerable,
+         :recoverable, :rememberable, :validatable,
+         :omniauthable, omniauth_providers: [ :google_oauth2 ]
+
+  # Googleログイン時に呼ばれるユーザー検索 or 生成メソッド
+  def self.from_omniauth(auth)
+    # providerとuidの一致するユーザーを検索し、存在しない場合は新規作成
+    where(provider: auth.provider, uid: auth.uid).first_or_create do |user|
+      user.email = auth.info.email # Googleから取得したメールアドレスを設定
+      user.password = Devise.friendly_token[0, 20] # ランダムなパスワードを自動生成
+      user.name = auth.info.name if auth.info.respond_to?(:name) # 名前があれば設定
+    end
+  end
+end
+```
+
+
+### 3. Google OAuth クライアントの準備
+1. Google Cloud Console に行く
+2. OAuth 用クライアント ID を作成
+    * 承認済みリダイレクト URI に http://localhost:3000/users/auth/google_oauth2/callback を登録
+3. クライアント ID とクライアント シークレットを控える
+
+### 4. OmniAuth 設定
+1. Devise初期化ファイルを開く（config/initializers/devise.rb）
+2. 以下を追加
+```ruby
+  # Google OAuth2の設定
+  config.omniauth :google_oauth2,
+  Rails.application.credentials.dig(:google, :client_id), # Google APIのクライアントID
+  Rails.application.credentials.dig(:google, :client_secret), # Google APIのクライアントシークレット
+  scope: "email,profile", # 取得する情報の範囲
+  prompt: "select_account"  # アカウント選択を毎回促す
+```
+
+
+### 5. Credentials に Google のキーを格納
+1. `EDITOR="code --wait" bin/rails credentials:edit`を実行
+2. 以下のようなキーを追加（ダブルクォーテーションは必要です。）
+```yml
+google:
+  client_id: "あなたの_GOOGLE_CLIENT_ID"
+  client_secret: "あなたの_GOOGLE_CLIENT_SECRET"
+```
+3. 保存して閉じる → `credentials.yml.enc`が更新される
+
+
+
+## 参考サイト
+* [RubyDoc\.info: ファイル: README – omniauth\-google\-oauth2 \(1\.2\.1\) のドキュメント – RubyDoc\.info](https://www.rubydoc.info/gems/omniauth-google-oauth2/1.2.1#devise)
+
+* [OAuth 2\.0 を使用して Google API にアクセスする  \|  Authorization  \|  Google for Developers](https://developers.google.com/identity/protocols/oauth2?hl=ja)
+
+* [OmniAuth: 概要 · heartcombo/devise Wiki](https://github.com/heartcombo/devise/wiki/OmniAuth:-Overview)
