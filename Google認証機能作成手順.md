@@ -88,6 +88,60 @@ google:
 
 
 
+### 6. OmniAuth コールバック用コントローラを作成
+1. コントローラーを作成
+```
+bin/rails generate controller users/omniauth_callbacks
+```
+2. コントローラを編集 (`app/controllers/users/omniauth_callbacks_controller.rb`)
+```ruby
+class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
+  # Googleから返ってきた認証情報を処理する
+  def google_oauth2
+    # Googleから取得した認証情報をもとにユーザーを検索 or 作成
+    @user = User.from_omniauth(request.env["omniauth.auth"])
+
+    if @user.persisted?
+      # DBに保存済みユーザーならログイン処理を実行
+      sign_in_and_redirect @user, event: :authentication
+      # ログイン成功メッセージを表示（ブラウザアクセス時のみ）
+      set_flash_message(:notice, :success, kind: "Google") if is_navigational_format?
+    else
+      # 保存できなかった認証情報を一時的にセッションへ保持（余計なデータは除外）
+      session["devise.google_data"] = request.env["omniauth.auth"].except(:extra)
+      # 新規登録画面へリダイレクト＋エラーメッセージ表示
+      redirect_to new_user_registration_url, alert: "Google認証に失敗しました"
+    end
+  end
+
+  # 認証処理が失敗したときの共通ハンドラー
+  def failure
+    redirect_to root_path
+  end
+end
+```
+
+
+### 7. ルーティングの追加
+`config/routes.rb`にDevise用ルーティングでコールバックコントローラを指定
+```ruby
+  # Deviseのルーティング設定でOmniauthコールバック用コントローラーを指定
+  devise_for :users, controllers: {
+    omniauth_callbacks: "users/omniauth_callbacks"
+  }
+```
+
+### 8. サインイン画面（ビュー）に Google ログインリンクを追加
+1. Deviseのビューファイルを一括作成
+```
+rails generate devise:views
+```
+2. Devise のサインインページ`app/views/devise/sessions/new.html.erb`に以下を追加
+```erb
+<%= link_to "Googleでログイン", user_google_oauth2_omniauth_authorize_path, class: "btn btn-google" %>
+```
+
+
 ## 参考サイト
 * [RubyDoc\.info: ファイル: README – omniauth\-google\-oauth2 \(1\.2\.1\) のドキュメント – RubyDoc\.info](https://www.rubydoc.info/gems/omniauth-google-oauth2/1.2.1#devise)
 
