@@ -66,7 +66,21 @@ http://localhost:3000/users/auth/google_oauth2/callback
 ```
 3. クライアント ID とクライアント シークレットを控える
 
-### 4. OmniAuth 設定
+
+
+### 4. Credentials に Google のキーを格納
+1. `EDITOR="code --wait" bin/rails credentials:edit`を実行
+2. 以下のようなキーを追加（ダブルクォーテーションは必要です。）
+```yml
+google:
+  client_id: "あなたの_GOOGLE_CLIENT_ID"
+  client_secret: "あなたの_GOOGLE_CLIENT_SECRET"
+```
+3. 保存して閉じる → `credentials.yml.enc`が更新される
+
+
+
+### 5. OmniAuth 設定
 1. Devise初期化ファイルを開く（config/initializers/devise.rb）
 2. 以下を追加
 ```ruby
@@ -77,17 +91,6 @@ http://localhost:3000/users/auth/google_oauth2/callback
   scope: "email,profile", # 取得する情報の範囲
   prompt: "select_account"  # アカウント選択を毎回促す
 ```
-
-
-### 5. Credentials に Google のキーを格納
-1. `EDITOR="code --wait" bin/rails credentials:edit`を実行
-2. 以下のようなキーを追加（ダブルクォーテーションは必要です。）
-```yml
-google:
-  client_id: "あなたの_GOOGLE_CLIENT_ID"
-  client_secret: "あなたの_GOOGLE_CLIENT_SECRET"
-```
-3. 保存して閉じる → `credentials.yml.enc`が更新される
 
 
 
