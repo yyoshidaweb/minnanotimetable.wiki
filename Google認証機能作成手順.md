@@ -156,7 +156,11 @@ bundle install
 ```
 
 ### 10. Google認証の動作確認
-1. ローカル開発環境で http://localhost:3000/users/sign_in にアクセス
+1. ローカル開発環境で
+```
+http://localhost:3000/users/sign_in
+```
+にアクセス
 2. `Sign in with GoogleOauth2`というリンクをクリックする
 3. Googleアカウント選択ページに遷移するので任意のアカウントでログインする
 4. トップページにリダイレクトされる
