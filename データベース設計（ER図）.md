@@ -3,43 +3,90 @@
 
 ```mermaid
 erDiagram
-    USERS {
-        string id PK "主キー"
-        string username UK "ユニーク"
-        string email UK "ユニーク"
-        string password "ハッシュ化"
-    }
+  %% ======= リレーション =======
+  EventNameTag ||--o{ Event : "イベント名タグ登録"
+  StageNameTag ||--o{ Stage : "ステージ名タグ登録"
+  PerformerNameTag ||--o{ Performer : "出演者名タグ登録"
 
-    TIMETABLES {
-        string id PK "主キー"
-        string user_id FK "外部キー(USERS.id)"
-        string name "タイトル"
-        string description "説明"
-        boolean is_published "公開フラグ"
-        datetime created_at "作成日時"
-        datetime updated_at "更新日時"
-    }
+  Event ||--o{ Stage : "ステージ"
+  Event ||--o{ Day : "日付"
 
-    STAGES {
-        string id PK "主キー"
-        string timetable_id FK "外部キー(TIMETABLES.id)"
-        string name "ステージ名"
-        string description "説明"
-        string address "住所"
-    }
+  Stage ||--o{ Performance : "出演情報（中間テーブル）"
 
-    ARTISTS {
-        string id PK "主キー"
-        string timetable_id FK "外部キー(TIMETABLES.id)"
-        string stage_id FK "外部キー(STAGES.id)"
-        string name "アーティスト名"
-        string start_time "開始時間"
-        string end_time "終了時間"
-        string description "説明"
-    }
+  Day ||--o{ Performance : "出演情報（中間テーブル）"
 
-    USERS ||--o{ TIMETABLES : "作成"
-    TIMETABLES ||--o{ STAGES : "持つ"
-    TIMETABLES ||--o{ ARTISTS : "持つ"
-    STAGES ||--o{ ARTISTS : "関連"
+  Performer ||--o{ Performance : "出演情報（中間テーブル）"
+
+  %% ======= タグ類 =======
+  EventNameTag {
+    bigint id PK
+    string name
+    datetime created_at
+    datetime updated_at
+  }
+
+  StageNameTag {
+    bigint id PK
+    string name
+    datetime created_at
+    datetime updated_at
+  }
+
+  PerformerNameTag {
+    bigint id PK
+    string name
+    datetime created_at
+    datetime updated_at
+  }
+
+  %% ======= イベント構造 =======
+  Event {
+    bigint id PK
+    bigint user_id FK
+    bigint event_name_tag_id FK
+    text description
+    datetime created_at
+    datetime updated_at
+  }
+
+  Stage {
+    bigint id PK
+    bigint event_id FK
+    bigint stage_name_tag_id FK
+    text description
+    string address
+    datetime created_at
+    datetime updated_at
+  }
+
+  Day {
+    bigint id PK
+    bigint event_id FK
+    date date
+    datetime created_at
+    datetime updated_at
+  }
+
+  %% ======= 出演者（プロフィールのみ） =======
+  Performer {
+    bigint id PK
+    bigint performer_name_tag_id FK
+    text description
+    string url
+    datetime created_at
+    datetime updated_at
+  }
+
+  %% ======= 出演情報 =======
+  Performance {
+    bigint id PK
+    bigint performer_id FK
+    bigint stage_id FK
+    bigint day_id FK
+    time start_time
+    time end_time
+    text notes
+    datetime created_at
+    datetime updated_at
+  }
 ```
