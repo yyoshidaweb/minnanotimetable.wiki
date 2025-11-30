@@ -4,44 +4,76 @@
 ```mermaid
 erDiagram
   %% ======= リレーション =======
-  EventNameTag ||--o{ Event : "イベント名タグ登録"
-  StageNameTag ||--o{ Stage : "ステージ名タグ登録"
-  PerformerNameTag ||--o{ Performer : "出演者名タグ登録"
+  %% ユーザー
+  USERS ||--o{ EVENTS : "複数のイベントを持つ"
+  USERS ||--o{ EVENT_FAVORITES : "お気に入りイベント情報<br>（中間テーブル）"
+  USERS ||--o{ PERFORMER_FAVORITES : "お気に入り出演者情報<br>（中間テーブル）"
 
-  Event ||--o{ Stage : "ステージ"
-  Event ||--o{ Day : "日付"
+  %% イベント
+  EVENT_NAME_TAGS ||--o{ EVENTS : "イベント名をタグとして登録する"
+  EVENTS ||--o{ STAGES : "複数のステージを持つ"
+  EVENTS ||--o{ DAYS : "複数の日付を持つ"
+  EVENTS ||--o{ PERFORMERS : "複数の出演者を持つ"
+  EVENTS ||--o{ EVENT_FAVORITES : "お気に入りイベント情報<br>（中間テーブル）"
 
-  Stage ||--o{ Performance : "出演情報（中間テーブル）"
+  %% ステージ
+  STAGE_NAME_TAGS ||--o{ STAGES : "ステージ名をタグとして登録する"
+  STAGES ||--o{ PERFORMANCES : "出演情報<br>（中間テーブル）"
 
-  Day ||--o{ Performance : "出演情報（中間テーブル）"
+  %% 日付
+  DAYS ||--o{ PERFORMANCES : "出演情報<br>（中間テーブル）"
 
-  Performer ||--o{ Performance : "出演情報（中間テーブル）"
+  %% 出演者
+  PERFORMER_NAME_TAGS ||--o{ PERFORMERS : "出演者名をタグとして登録する"
+  PERFORMERS ||--o{ PERFORMANCES : "出演情報<br>（中間テーブル）"
+  PERFORMERS ||--o{ PERFORMER_FAVORITES : "お気に入り出演者情報<br>（中間テーブル）"
 
-  %% ======= タグ類 =======
-  EventNameTag {
+  %% ======= エンティティ =======
+  %% ユーザー
+  USERS {
     bigint id PK
+    string username UK
     string name
+    text description
+    string provider
+    string uid
+    string email
+    string encrypted_password
+    datetime remember_created_at
+    datetime reset_password_sent_at
+    string reset_password_token
     datetime created_at
     datetime updated_at
   }
 
-  StageNameTag {
+  %% イベント名タグ
+  EVENT_NAME_TAGS {
     bigint id PK
-    string name
+    string name UK
     datetime created_at
     datetime updated_at
   }
 
-  PerformerNameTag {
+  %% ステージ名タグ
+  STAGE_NAME_TAGS {
     bigint id PK
-    string name
+    string name UK
     datetime created_at
     datetime updated_at
   }
 
-  %% ======= イベント構造 =======
-  Event {
+  %% 出演者名タグ
+  PERFORMER_NAME_TAGS {
     bigint id PK
+    string name UK
+    datetime created_at
+    datetime updated_at
+  }
+
+  %% イベント
+  EVENTS {
+    bigint id PK
+    string event_key UK
     bigint user_id FK
     bigint event_name_tag_id FK
     text description
@@ -49,7 +81,8 @@ erDiagram
     datetime updated_at
   }
 
-  Stage {
+  %% ステージ
+  STAGES {
     bigint id PK
     bigint event_id FK
     bigint stage_name_tag_id FK
@@ -59,7 +92,8 @@ erDiagram
     datetime updated_at
   }
 
-  Day {
+  %% 日付
+  DAYS {
     bigint id PK
     bigint event_id FK
     date date
@@ -67,9 +101,10 @@ erDiagram
     datetime updated_at
   }
 
-  %% ======= 出演者（プロフィールのみ） =======
-  Performer {
+  %% 出演者（プロフィールのみ）
+  PERFORMERS {
     bigint id PK
+    bigint event_id FK
     bigint performer_name_tag_id FK
     text description
     string url
@@ -77,15 +112,33 @@ erDiagram
     datetime updated_at
   }
 
-  %% ======= 出演情報 =======
-  Performance {
+  %% 出演情報（中間テーブル）
+  PERFORMANCES {
+    bigint id PK "主キー"
+    bigint performer_id FK "出演者（Not Null）"
+    bigint stage_id FK "ステージ（Not Null）"
+    bigint day_id FK "日付（Not Null）"
+    time start_time "開始時刻（Not Null）"
+    time end_time "終了時刻（Not Null）"
+    bigint duration "出演時間（自動計算, Not Null）"
+    datetime created_at "作成日時（Not Null）"
+    datetime updated_at "更新日時（Not Null）"
+  }
+
+  %% お気に入りイベント情報<br>（中間テーブル）
+  EVENT_FAVORITES {
     bigint id PK
+    bigint user_id FK
+    bigint event_id FK
+    datetime created_at
+    datetime updated_at
+  }
+
+  %% お気に入り出演者情報<br>（中間テーブル）
+  PERFORMER_FAVORITES {
+    bigint id PK
+    bigint user_id FK
     bigint performer_id FK
-    bigint stage_id FK
-    bigint day_id FK
-    time start_time
-    time end_time
-    text notes
     datetime created_at
     datetime updated_at
   }
