@@ -107,7 +107,7 @@ erDiagram
     bigint event_id FK
     bigint performer_name_tag_id FK
     text description
-    string url
+    string website_url
     datetime created_at
     datetime updated_at
   }
