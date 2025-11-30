@@ -5,6 +5,8 @@
 
 * [データベース設計（ER図）](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E8%A8%AD%E8%A8%88%EF%BC%88ER%E5%9B%B3%EF%BC%89)
 
+* [シーケンス図](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%82%B7%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B9%E5%9B%B3)
+
 * [GitHubと自動デプロイの運用方針（GitHub Flow）](https://github.com/yyoshidaweb/minnanotimetable/wiki/GitHub%E3%81%A8%E8%87%AA%E5%8B%95%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%AE%E9%81%8B%E7%94%A8%E6%96%B9%E9%87%9D%EF%BC%88GitHub-Flow%EF%BC%89)
 
 * [コミットメッセージ規約](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A6%8F%E7%B4%84)
