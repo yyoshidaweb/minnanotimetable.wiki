@@ -143,3 +143,5 @@ erDiagram
     datetime updated_at
   }
 ```
+
+## schema.rb
