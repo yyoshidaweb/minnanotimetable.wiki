@@ -72,13 +72,14 @@ erDiagram
 
   %% イベント
   EVENTS {
-    bigint id PK
-    string event_key UK
-    bigint user_id FK
-    bigint event_name_tag_id FK
-    text description
-    datetime created_at
-    datetime updated_at
+    bigint id PK "主キー"
+    string event_key UK "一意のイベントキー"
+    bigint user_id FK "ユーザーの外部キー"
+    bigint event_name_tag_id FK "タグの外部キー"
+    boolean is_published "公開フラグ"
+    text description "説明"
+    datetime created_at "作成日"
+    datetime updated_at "更新日"
   }
 
   %% ステージ
