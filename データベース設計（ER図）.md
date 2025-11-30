@@ -121,7 +121,7 @@ erDiagram
     bigint day_id FK "日付（Not Null）"
     time start_time "開始時刻（Not Null）"
     time end_time "終了時刻（Not Null）"
-    bigint duration "出演時間（自動計算, Not Null）"
+    integer duration "出演時間（自動計算, Not Null）"
     datetime created_at "作成日時（Not Null）"
     datetime updated_at "更新日時（Not Null）"
   }
