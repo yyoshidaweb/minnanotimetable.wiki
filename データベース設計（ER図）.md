@@ -89,6 +89,7 @@ erDiagram
     bigint stage_name_tag_id FK
     text description
     string address
+    integer position
     datetime created_at
     datetime updated_at
   }
