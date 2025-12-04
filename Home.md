@@ -32,3 +32,5 @@
 * [数秒後に消えるフラッシュメッセージを作る手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E6%95%B0%E7%A7%92%E5%BE%8C%E3%81%AB%E6%B6%88%E3%81%88%E3%82%8B%E3%83%95%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%92%E4%BD%9C%E3%82%8B%E6%89%8B%E9%A0%86)
 
 * [自動でサイズが変化するテキスト入力フォームを作る手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E8%87%AA%E5%8B%95%E3%81%A7%E3%82%B5%E3%82%A4%E3%82%BA%E3%81%8C%E5%A4%89%E5%8C%96%E3%81%99%E3%82%8B%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E5%85%A5%E5%8A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E4%BD%9C%E3%82%8B%E6%89%8B%E9%A0%86)
+
+* [fields\_forを使って親モデルのフォーム内で、関連する子モデルの入力欄を扱う手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/fields_for%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%A6%AA%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%86%85%E3%81%A7%E3%80%81%E9%96%A2%E9%80%A3%E3%81%99%E3%82%8B%E5%AD%90%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E5%85%A5%E5%8A%9B%E6%AC%84%E3%82%92%E6%89%B1%E3%81%86%E6%89%8B%E9%A0%86)
