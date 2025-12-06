@@ -1,3 +1,5 @@
+これは [issue #113](https://github.com/yyoshidaweb/minnanotimetable/issues/113) 実施時のメモです
+
 ## 概要
 この機能は、入力欄に文字を入力するとタグ候補を最大5件表示し、クリックすると入力欄へ反映する仕組みです。Turbo Stream で部分更新し、Stimulus で検索・選択・表示制御を行います。
 
