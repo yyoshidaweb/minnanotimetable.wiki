@@ -118,11 +118,11 @@ erDiagram
   PERFORMANCES {
     bigint id PK "主キー"
     bigint performer_id FK "出演者（Not Null）"
-    bigint stage_id FK "ステージ（Not Null）"
-    bigint day_id FK "日付（Not Null）"
-    time start_time "開始時刻（Not Null）"
-    time end_time "終了時刻（Not Null）"
-    integer duration "出演時間（自動計算, Not Null）"
+    bigint stage_id FK "ステージ"
+    bigint day_id FK "日付"
+    time start_time "開始時刻"
+    time end_time "終了時刻"
+    integer duration "出演時間（自動計算）"
     datetime created_at "作成日時（Not Null）"
     datetime updated_at "更新日時（Not Null）"
   }
@@ -201,12 +201,12 @@ ActiveRecord::Schema[8.1].define(version: 2025_12_02_084144) do
 
   create_table "performances", force: :cascade do |t|
     t.datetime "created_at", null: false
-    t.integer "day_id", null: false
-    t.integer "duration", null: false
-    t.time "end_time", null: false
+    t.integer "day_id"
+    t.integer "duration"
+    t.time "end_time"
     t.integer "performer_id", null: false
-    t.integer "stage_id", null: false
-    t.time "start_time", null: false
+    t.integer "stage_id"
+    t.time "start_time"
     t.datetime "updated_at", null: false
     t.index ["day_id"], name: "index_performances_on_day_id"
     t.index ["performer_id"], name: "index_performances_on_performer_id"
