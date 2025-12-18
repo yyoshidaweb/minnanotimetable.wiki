@@ -38,3 +38,5 @@
 * [ルーティングが壊れた？ネストしたリソースが生成するURLの罠](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%8C%E5%A3%8A%E3%82%8C%E3%81%9F%EF%BC%9F%E3%83%8D%E3%82%B9%E3%83%88%E3%81%97%E3%81%9F%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%8C%E7%94%9F%E6%88%90%E3%81%99%E3%82%8BURL%E3%81%AE%E7%BD%A0)
 
 * [時刻選択フォームでNullを許可したい時の手順と失敗例](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E6%99%82%E5%88%BB%E9%81%B8%E6%8A%9E%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%A7Null%E3%82%92%E8%A8%B1%E5%8F%AF%E3%81%97%E3%81%9F%E3%81%84%E6%99%82%E3%81%AE%E6%89%8B%E9%A0%86%E3%81%A8%E5%A4%B1%E6%95%97%E4%BE%8B)
+
+* [GitHub Actions がPRでは成功したのにも関わらず、マージ後に失敗した際の対処方法](https://github.com/yyoshidaweb/minnanotimetable/wiki/GitHub-Actions-%E3%81%8CPR%E3%81%A7%E3%81%AF%E6%88%90%E5%8A%9F%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AB%E3%82%82%E9%96%A2%E3%82%8F%E3%82%89%E3%81%9A%E3%80%81%E3%83%9E%E3%83%BC%E3%82%B8%E5%BE%8C%E3%81%AB%E5%A4%B1%E6%95%97%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AE%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95)
