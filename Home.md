@@ -1,4 +1,4 @@
-## 🎶 みんなのタイムテーブルについて
+## 🎶 みんなのタイムテーブルについて（開発者向け）
 * [要件定義書](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9%E6%9B%B8)
 
 * [GitHubと自動デプロイの運用方針（GitHub Flow）](https://github.com/yyoshidaweb/minnanotimetable/wiki/GitHub%E3%81%A8%E8%87%AA%E5%8B%95%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%AE%E9%81%8B%E7%94%A8%E6%96%B9%E9%87%9D%EF%BC%88GitHub-Flow%EF%BC%89)
@@ -12,7 +12,7 @@
 
 
 
-## 💡 Tips
+## 💡 Tips（開発者向け）
 「みんなのタイムテーブル」の開発中に詰まったポイントをまとめました。
 * [RailsアプリをGit管理を継続しながら再構築する手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/Rails%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92Git%E7%AE%A1%E7%90%86%E3%82%92%E7%B6%99%E7%B6%9A%E3%81%97%E3%81%AA%E3%81%8C%E3%82%89%E5%86%8D%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
 
