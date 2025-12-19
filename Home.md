@@ -5,6 +5,8 @@
 
 * [コミットメッセージ規約](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A6%8F%E7%B4%84)
 
+* [テスト用Seedデータ初期化コマンド](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E3%83%86%E3%82%B9%E3%83%88%E7%94%A8Seed%E3%83%87%E3%83%BC%E3%82%BF%E5%88%9D%E6%9C%9F%E5%8C%96%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
+
 
 ---
 
