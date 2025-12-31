@@ -2,7 +2,7 @@
 
 ## 1. モーダルの基本構成（Turbo Frame）
 
-1. レイアウト（または各ページ）に空の受け皿として `turbo_frame_tag "modal"` を配置する
+1. 共通レイアウト（または各ページ）に空の受け皿として `turbo_frame_tag "modal"` を配置する
 2. モーダルで開きたいリンクに `data: { turbo_frame: "modal" }` を指定する
 3. モーダル用ページ（例：new / edit）を通常のHTMLとして作成する
 
