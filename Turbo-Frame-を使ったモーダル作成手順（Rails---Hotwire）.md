@@ -31,7 +31,7 @@
 12. create / update 成功時は `redirect_to` を行わない
 13. 代わりに `create.turbo_stream.erb` を作成する
 14. `<%= turbo_stream.update "modal", "" %>` でモーダルを閉じる
-15. 必要に応じて他要素（select等）を `turbo_stream.update` で即時更新する
+15. 必要に応じて他要素（select等）を `turbo_stream.update` で即時更新する（コントローラーで`@stages`や`@performers`をビューに渡す）
 
 
 
