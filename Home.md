@@ -45,3 +45,5 @@
 * [GitHub Actions がPRでは成功したのにも関わらず、マージ後に失敗した際の対処方法](https://github.com/yyoshidaweb/minnanotimetable/wiki/GitHub-Actions-%E3%81%8CPR%E3%81%A7%E3%81%AF%E6%88%90%E5%8A%9F%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AB%E3%82%82%E9%96%A2%E3%82%8F%E3%82%89%E3%81%9A%E3%80%81%E3%83%9E%E3%83%BC%E3%82%B8%E5%BE%8C%E3%81%AB%E5%A4%B1%E6%95%97%E3%81%97%E3%81%9F%E9%9A%9B%E3%81%AE%E5%AF%BE%E5%87%A6%E6%96%B9%E6%B3%95)
 
 * [Turbo Frame を使ったモーダル作成手順（Rails Hotwire）](https://github.com/yyoshidaweb/minnanotimetable/wiki/Turbo-Frame-%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%A2%E3%83%BC%E3%83%80%E3%83%AB%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%88Rails---Hotwire%EF%BC%89)
+
+* [遷移元によってUI切り替え・リダイレクト先を分岐する方法（セッション利用）](https://github.com/yyoshidaweb/minnanotimetable/wiki/%E9%81%B7%E7%A7%BB%E5%85%83%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6UI%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%83%BB%E3%83%AA%E3%83%80%E3%82%A4%E3%83%AC%E3%82%AF%E3%83%88%E5%85%88%E3%82%92%E5%88%86%E5%B2%90%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%EF%BC%88%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%A9%E7%94%A8%EF%BC%89)
