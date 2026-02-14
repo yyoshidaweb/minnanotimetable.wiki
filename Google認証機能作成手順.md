@@ -69,14 +69,17 @@ http://localhost:3000/users/auth/google_oauth2/callback
 
 
 ### 4. Credentials に Google のキーを格納
-1. `EDITOR="code --wait" bin/rails credentials:edit`を実行
+1. 環境に応じて以下のコマンドでcredentials編集を実行
+    - 開発環境：`EDITOR="code --wait" bin/rails credentials:edit`
+    - ステージング環境：`EDITOR="code --wait" bin/rails credentials:edit --environment staging`
+    - 本番環境：`EDITOR="code --wait" bin/rails credentials:edit --environment production`
 2. 以下のようなキーを追加（ダブルクォーテーションは必要です。）
 ```yml
 google:
   client_id: "あなたの_GOOGLE_CLIENT_ID"
   client_secret: "あなたの_GOOGLE_CLIENT_SECRET"
 ```
-3. 保存して閉じる → `credentials.yml.enc`が更新される
+3. 保存して閉じる → `credentials/`配下のymlファイルが更新される
 
 
 
