@@ -1,3 +1,5 @@
+これは、 [issue #274](https://github.com/yyoshidaweb/minnanotimetable/issues/274) 実施時のメモです。
+
 ## ■ 発生したエラー
 
 ```
