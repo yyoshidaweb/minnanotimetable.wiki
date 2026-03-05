@@ -56,3 +56,5 @@
 * [\.DS\_Store を Git の管理対象から外す手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/.DS_Store-%E3%82%92-Git-%E3%81%AE%E7%AE%A1%E7%90%86%E5%AF%BE%E8%B1%A1%E3%81%8B%E3%82%89%E5%A4%96%E3%81%99%E6%89%8B%E9%A0%86)
 
 * [Dependabotのアップデートチェックを手動実行する方法](https://github.com/yyoshidaweb/minnanotimetable/wiki/Dependabot%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%92%E6%89%8B%E5%8B%95%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+
+- [Render本番環境はPostgreSQL、PRプレビュー環境はSQLiteで動かす構成に変更する手順](https://github.com/yyoshidaweb/minnanotimetable/wiki/Render%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E3%81%AFPostgreSQL%E3%80%81PR%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E7%92%B0%E5%A2%83%E3%81%AFSQLite%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%99%E6%A7%8B%E6%88%90%E3%81%AB%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
