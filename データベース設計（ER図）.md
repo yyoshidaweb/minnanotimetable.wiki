@@ -7,7 +7,7 @@ erDiagram
   %% ユーザー
   USERS ||--o{ EVENTS : "複数のイベントを持つ"
   USERS ||--o{ EVENT_FAVORITES : "お気に入りイベント情報<br>（中間テーブル）"
-  USERS ||--o{ PERFORMER_FAVORITES : "お気に入り出演者情報<br>（中間テーブル）"
+  USERS ||--o{ PERFORMANCE_FAVORITES : "お気に入り出演情報<br>（中間テーブル）"
 
   %% イベント
   EVENT_NAME_TAGS ||--o{ EVENTS : "イベント名をタグとして登録する"
@@ -26,7 +26,7 @@ erDiagram
   %% 出演者
   PERFORMER_NAME_TAGS ||--o{ PERFORMERS : "出演者名をタグとして登録する"
   PERFORMERS ||--o{ PERFORMANCES : "出演情報<br>（中間テーブル）"
-  PERFORMERS ||--o{ PERFORMER_FAVORITES : "お気に入り出演者情報<br>（中間テーブル）"
+  PERFORMANCES ||--o{ PERFORMANCE_FAVORITES : "お気に入り出演情報<br>（中間テーブル）"
 
   %% ======= エンティティ =======
   %% ユーザー
@@ -136,11 +136,11 @@ erDiagram
     datetime updated_at
   }
 
-  %% お気に入り出演者情報<br>（中間テーブル）
-  PERFORMER_FAVORITES {
+  %% お気に入り出演情報<br>（中間テーブル）
+  PERFORMANCE_FAVORITES {
     bigint id PK
     bigint user_id FK
-    bigint performer_id FK
+    bigint performance_id FK
     datetime created_at
     datetime updated_at
   }
